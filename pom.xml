@@ -20,6 +20,8 @@
         <maven.checkstyle.plugin.configLocation>
             https://raw.githubusercontent.com/mate-academy/style-guides/master/java/checkstyle.xml
         </maven.checkstyle.plugin.configLocation>
+
+        <lombok.version>1.18.48</lombok.version>
     </properties>
     <dependencies>
         <dependency>
