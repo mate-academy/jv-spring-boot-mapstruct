@@ -16,17 +16,17 @@ import org.mapstruct.Named;
 public interface StudentMapper {
     @Mappings({
             @Mapping(source = "group.id", target = "groupId"),
-            @Mapping(source = "subjects", target = "subjectIds", qualifiedByName = "subjectIdsToDto"),
+            @Mapping(source = "subjects", target = "subjectIds",
+                    qualifiedByName = "subjectIdsToDto"),
     })
     StudentDto toDto(Student student);
-
 
     @Mapping(source = "group.id", target = "groupId")
     StudentWithoutSubjectsDto toStudentWithoutSubjectsDto(Student student);
 
     @Mappings({
             @Mapping(source = "groupId", target = "group.id"),
-            @Mapping(source = "subjects", target = "subjects",qualifiedByName = "dtoToSubjectIds"),
+            @Mapping(source = "subjects", target = "subjects", qualifiedByName = "dtoToSubjectIds"),
             @Mapping(target = "id", ignore = true),
             @Mapping(target = "socialSecurityNumber", ignore = true)
     })
